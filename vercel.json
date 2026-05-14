@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/김비서-데이터/$1" }
+  ]
+}
