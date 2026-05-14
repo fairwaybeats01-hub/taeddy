@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m http.server 8000)",
+      "Read(//tmp/**)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "mcp__Claude_in_Chrome__browser_batch",
+      "WebFetch(domain:www.livgolf.com)",
+      "Bash(pip show *)",
+      "Bash(pip install *)",
+      "Bash(pip3 install *)",
+      "Bash(python3 make_report.py)",
+      "Bash(find /Library/Fonts /System/Library/Fonts ~/Library/Fonts -name \"*.ttf\" -o -name \"*.otf\" 2>/dev/null | grep -iE \"\\(gothic|gothic|nanum|apple|malgun|noto.*kr|noto.*cjk\\)\" | head -20)",
+      "Bash(date -v+fri +\"%m/%d\")",
+      "Bash(python3 -c \"from datetime import date, timedelta; today=date\\(2026,5,14\\); days=\\(4-today.weekday\\(\\)\\)%7; print\\(\\(today+timedelta\\(days=days\\)\\).strftime\\('%m/%d'\\)\\)\")",
+      "Bash(mkdir -p \"/Users/home/Downloads/워크숍-실습/.claude/commands\")",
+      "Bash(python3 -)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}

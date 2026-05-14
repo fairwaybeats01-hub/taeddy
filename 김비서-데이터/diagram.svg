@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200">
+  <defs>
+    <style>
+      .stage-box {
+        filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+      }
+      .stage-text {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+        text-anchor: middle;
+        dominant-baseline: middle;
+      }
+      .arrow {
+        stroke-width: 2;
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .arrow-head {
+        fill: #999;
+      }
+    </style>
+
+    <!-- 화살표 마커 정의 -->
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#999"/>
+    </marker>
+  </defs>
+
+  <!-- 배경 -->
+  <rect width="800" height="200" fill="#ffffff" opacity="0.02"/>
+
+  <!-- 1단계: 기획 -->
+  <g class="stage-box">
+    <rect x="20" y="50" width="120" height="100" rx="15" ry="15" fill="#FFD9E6" stroke="#FFB3D9" stroke-width="2"/>
+    <text x="80" y="100" class="stage-text" fill="#333">기획</text>
+    <text x="80" y="130" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 11px; text-anchor: middle; fill: #666;">기획 및 목표</text>
+  </g>
+
+  <!-- 화살표 1→2 -->
+  <line x1="150" y1="100" x2="180" y2="100" class="arrow" stroke="#999" marker-end="url(#arrowhead)"/>
+
+  <!-- 2단계: 제작 -->
+  <g class="stage-box">
+    <rect x="190" y="50" width="120" height="100" rx="15" ry="15" fill="#D4E9FF" stroke="#A8D5FF" stroke-width="2"/>
+    <text x="250" y="100" class="stage-text" fill="#333">제작</text>
+    <text x="250" y="130" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 11px; text-anchor: middle; fill: #666;">콘텐츠 제작</text>
+  </g>
+
+  <!-- 화살표 2→3 -->
+  <line x1="320" y1="100" x2="350" y2="100" class="arrow" stroke="#999" marker-end="url(#arrowhead)"/>
+
+  <!-- 3단계: 검토 -->
+  <g class="stage-box">
+    <rect x="360" y="50" width="120" height="100" rx="15" ry="15" fill="#D4F5E9" stroke="#A8E6D9" stroke-width="2"/>
+    <text x="420" y="100" class="stage-text" fill="#333">검토</text>
+    <text x="420" y="130" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 11px; text-anchor: middle; fill: #666;">품질 검토</text>
+  </g>
+
+  <!-- 화살표 3→4 -->
+  <line x1="490" y1="100" x2="520" y2="100" class="arrow" stroke="#999" marker-end="url(#arrowhead)"/>
+
+  <!-- 4단계: 배포 -->
+  <g class="stage-box">
+    <rect x="530" y="50" width="120" height="100" rx="15" ry="15" fill="#FFE9D4" stroke="#FFD4A8" stroke-width="2"/>
+    <text x="590" y="100" class="stage-text" fill="#333">배포</text>
+    <text x="590" y="130" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 11px; text-anchor: middle; fill: #666;">공식 배포</text>
+  </g>
+
+  <!-- 화살표 4→5 -->
+  <line x1="660" y1="100" x2="690" y2="100" class="arrow" stroke="#999" marker-end="url(#arrowhead)"/>
+
+  <!-- 5단계: 분석 -->
+  <g class="stage-box">
+    <rect x="700" y="50" width="80" height="100" rx="15" ry="15" fill="#EDD9FF" stroke="#D9B3FF" stroke-width="2"/>
+    <text x="740" y="100" class="stage-text" fill="#333">분석</text>
+    <text x="740" y="130" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 11px; text-anchor: middle; fill: #666;">성과 분석</text>
+  </g>
+
+  <!-- 범례 (선택 사항) -->
+  <g style="opacity: 0.7;">
+    <text x="20" y="185" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 10px; fill: #999;">마케팅 콘텐츠 제작 워크플로우</text>
+  </g>
+</svg>
